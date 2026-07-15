@@ -56,20 +56,6 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Run the notebook:
-
-```bash
-jupyter lab notebooks/medicinal_chemistry_dmpk_capability.ipynb
-```
-
-Alternatively, create the Conda environment:
-
-```bash
-conda env create -f environment.yml
-conda activate mitochondrial-drug-discovery
-jupyter lab
-```
-
 The workflow uses a fixed random seed to support reproducible simulation and analysis. Generated outputs are retained under `outputs/` so results can be inspected without rerunning the notebook.
 
 ## Analysis workflow
@@ -85,12 +71,6 @@ The workflow uses a fixed random seed to support reproducible simulation and ana
 ## Representative findings from the simulated programme
 
 The integrated analysis identifies a balanced candidate with high analytical purity, a wide cellular therapeutic window, oral exposure above the cellular activity threshold, favourable simulated adiposity reduction, and minimal simulated thermal perturbation. These results support confirmatory experiments and formal safety assessment within the fictional workflow; they are not evidence of efficacy in humans.
-
-## Manuscript
-
-A two-column scientific manuscript describing the molecular rationale, systems-level framework, methods, simulated results, interpretation, limitations, references, and supplementary material is available at:
-
-[`manuscript/integrated_medicinal_chemistry_dmpk_manuscript.docx`](manuscript/integrated_medicinal_chemistry_dmpk_manuscript.docx)
 
 ## Author
 
