@@ -1,0 +1,16 @@
+name: mitochondrial-drug-discovery
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab>=4.2
+  - notebook>=7.2
+  - nbconvert>=7.16
+  - numpy>=1.26
+  - pandas>=2.1
+  - matplotlib>=3.8
+  - scipy>=1.11
+  - scikit-learn>=1.4
+  - statsmodels>=0.14.2
+  - patsy>=0.5.6
+  - openpyxl>=3.1

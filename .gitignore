@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary and generated working files
+*.tmp
+*.log
+~$*.docx

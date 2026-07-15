@@ -1,0 +1,8 @@
+check,passed,detail
+Unique compound identifiers,True,180 unique IDs
+Unique batch identifiers,True,180 unique IDs
+All batches map to registered compounds,True,Foreign-key check
+All PK records map to registered compounds,True,Foreign-key check
+Purity constrained to 0–100%,True,Range check
+No negative concentrations,True,Range check
+All released batches have complete CoA,True,Release governance

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite the repository."
+title: "Mitochondrial Drug Discovery Workflow"
+type: software
+authors:
+  - family-names: "Petalcorin"
+    given-names: "Mark Ihrwell R."
+repository-code: "https://github.com/mpetalcorin/mitochondrial-drug-discovery-workflow"
+abstract: "A reproducible medicinal chemistry, DMPK, mitochondrial bioenergetics, pharmacokinetics, efficacy, and candidate-progression workflow using literature-informed simulated data."
+keywords:
+  - medicinal chemistry
+  - DMPK
+  - mitochondrial bioenergetics
+  - pharmacokinetics
+  - machine learning
+  - drug discovery
+license: MIT
+version: 1.0.0
+date-released: 2026-07-15
