@@ -74,7 +74,7 @@ The integrated analysis identifies a balanced candidate with high analytical pur
 
 ## Author
 
-**Mark Ihrwell R. Petalcorin, PhD**  
+**Mark I.R. Petalcorin**  
 Molecular biology, biochemistry, mitochondrial bioenergetics, cancer metabolism, and machine learning for drug discovery.
 
 ## Licence
